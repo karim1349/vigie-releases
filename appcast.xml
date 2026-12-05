@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Vigie</title>
+    <item>
+      <title>Vigie 0.1.1</title>
+      <pubDate>Sat, 05 Dec 2026 21:06:47 GMT</pubDate>
+      <sparkle:version>0.1.1</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[- Vigie installed from the download now updates itself: it checks for a new release once a day and offers to install it (Settings › General, or Vigie › Check for Updates…). If you installed 0.1.0 from the download, install this version by hand once; later versions arrive on their own.
+- Installed from a clone, Vigie keeps updating through release tags, as before.]]></description>
+      <enclosure url="https://github.com/karim1349/vigie-releases/releases/download/v0.1.1/Vigie-0.1.1.dmg" sparkle:edSignature="pjdCfMoNBZuO4+e/tUh9VLbqKX4+XT1bzduwlPSWFYVyqxOIex8e3YCEhBWsE5baII8S55cI2f09LZrl2/vQAA==" length="33036043" type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>
