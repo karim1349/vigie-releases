@@ -3,6 +3,22 @@
   <channel>
     <title>Vigie</title>
     <item>
+      <title>Vigie 0.2.0</title>
+      <pubDate>Mon, 07 Dec 2026 14:21:10 GMT</pubDate>
+      <sparkle:version>0.2.0</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[- Import past sessions: a first-run sheet reads your Claude Code and Codex history, proposes subjects per project, and files your recent sessions.
+- Zoom the canvas from the keyboard (⌘+ ⌘− ⌘0) down to 10%; far out, the canvas becomes a map with subject names and a dot per session.
+- Canvas moves glide, and Tidy up arranges a project once and keeps it.
+- Agents that aren't installed are no longer offered; Settings › Agents shows how to add one.
+- Replies you type on a card now show in its Conversation.
+- A swarm lead's dialog shows every worker; a worker's dialog names its lead.
+- iPhone: works offline, keeps the last canvas and sends what you wrote when the Mac is back.
+- Fixes: Update no longer refuses a clone with local commits; the routing spinner no longer draws a line across the window.]]></description>
+      <enclosure url="https://github.com/karim1349/vigie-releases/releases/download/v0.2.0/Vigie-0.2.0.dmg" sparkle:edSignature="lh7pSG4IMrfMeZ6iTU+btR8Vqik0EQbPn0+x1HQVhmEV3MLXNeAYCgjTvd68wIjB8y5LLkAcR9mvrXQN8AcZBA==" length="33355236" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Vigie 0.1.1</title>
       <pubDate>Sat, 05 Dec 2026 21:06:47 GMT</pubDate>
       <sparkle:version>0.1.1</sparkle:version>
