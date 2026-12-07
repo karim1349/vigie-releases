@@ -3,6 +3,18 @@
   <channel>
     <title>Vigie</title>
     <item>
+      <title>Vigie 0.3.0</title>
+      <pubDate>Mon, 07 Dec 2026 18:14:34 GMT</pubDate>
+      <sparkle:version>0.3.0</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[- First launch asks whether you work on code. If you don't, Settings › General can hide branches, reviews, merges, build swarms and the terminal button.
+- A downloaded Vigie no longer needs Apple's developer tools: it never triggers the "install developer tools" dialog on a Mac without them.
+- Tidy up keeps the same layout when you click it again, and tall islands spread into more columns when the screen has room.
+- A swarm started from a workspace holding several repos now works: the plan names the repo it builds in.]]></description>
+      <enclosure url="https://github.com/karim1349/vigie-releases/releases/download/v0.3.0/Vigie-0.3.0.dmg" sparkle:edSignature="98W/tiWL2uEfv7rwpmZPjuD4YaAqUAvKRPfXZMwt5K1syl7yiDW2paxGb8+5Hvo73OmdJXzwsznJoIe4gkBgCQ==" length="34439753" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Vigie 0.2.1</title>
       <pubDate>Mon, 07 Dec 2026 14:58:22 GMT</pubDate>
       <sparkle:version>0.2.1</sparkle:version>
