@@ -3,6 +3,20 @@
   <channel>
     <title>Vigie</title>
     <item>
+      <title>Vigie 0.4.0</title>
+      <pubDate>Thu, 10 Dec 2026 14:35:36 GMT</pubDate>
+      <sparkle:version>0.4.0</sparkle:version>
+      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[- Lists on subjects: agents keep to-do lists and lists of things (with price, link…) that you tick on the Mac and the iPhone.
+- iPhone: dictate replies and prompts with the mic, on the device.
+- iPhone: optional "Do small tasks on this phone" adds reminders and events itself with Apple's on-device model; Siri "Add to Vigie" asks before adding.
+- Reply to a session right in its card; drafts open in their own editor.
+- Settings › Projects › Show only: hide every project but the ones you pick, on Mac and iPhone.
+- Session dialogs keep their scroll, composer route chips show the full place, and the phone's keyboard goes away when you move the canvas.]]></description>
+      <enclosure url="https://github.com/karim1349/vigie-releases/releases/download/v0.4.0/Vigie-0.4.0.dmg" sparkle:edSignature="1cn7YlNNZkEr/0V78fUpfFQk2XZnrhuuNKtzDOoHVj/G1HG1YhqLIBgsqlZmV0WRHL8gYBHGFUsRFkPM+mrbDQ==" length="35342454" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Vigie 0.3.0</title>
       <pubDate>Mon, 07 Dec 2026 18:14:34 GMT</pubDate>
       <sparkle:version>0.3.0</sparkle:version>
