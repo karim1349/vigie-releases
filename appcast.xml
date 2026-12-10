@@ -3,6 +3,20 @@
   <channel>
     <title>Vigie</title>
     <item>
+      <title>Vigie 0.5.0</title>
+      <pubDate>Thu, 10 Dec 2026 20:51:05 GMT</pubDate>
+      <sparkle:version>0.5.0</sparkle:version>
+      <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[- On the phone, open a session's conversation and the files it wrote, and a subject's journal and sources, read from the Mac.
+- The phone takes files and pictures by drag and drop, by paste, and from the camera (Take Photo).
+- A finished or stopped session on the phone shows the Mac card's end buttons: Log & merge, Merge, no log, Reopen, Hand off.
+- The phone's project picker sits at the top left of the canvas; long subject titles stay on one line in New session.
+- Text copied from Notes or Safari pastes as words, not as a file.
+- The always-on agent (off by default) starts from what Vigie knows: lists, cards waiting on you, reports and next steps, and can fill in details on list items.]]></description>
+      <enclosure url="https://github.com/karim1349/vigie-releases/releases/download/v0.5.0/Vigie-0.5.0.dmg" sparkle:edSignature="N7d7EC27+/g+0K/gTONi1fHPjlV4Oolbl2WN3C73uNLS8lXYNKuE8c//hlhnz6ulwEzUSgZZPru+tZA8siIKBQ==" length="35317796" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Vigie 0.4.0</title>
       <pubDate>Thu, 10 Dec 2026 14:35:36 GMT</pubDate>
       <sparkle:version>0.4.0</sparkle:version>
